@@ -26,3 +26,9 @@ ___
 - All work must be your own. During the grading process we will check the revision history. Submissions that do not meet this requirement will not be considered.
 - You must have at least two new routes in your index.js file and one new pug template for the homepage.
 - You must create a developer test account and link to it in your README.md file. Submissions that do not meet this requirement will not be considered.
+
+
+## Local setup
+1. Run `npm install`.
+2. Create a local `.env` file with `PRIVATE_APP_ACCESS=<your private app token>`. Never commit the token.
+3. Run `node index.js` and open `http://localhost:3000`. Set `PORT` if 3000 is in use.
