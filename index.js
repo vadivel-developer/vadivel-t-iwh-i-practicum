@@ -31,7 +31,7 @@ app.post('/update-cobj', (req, res) => {
 });
 
 const port = process.env.PORT || 3000;
-app.listen(port, () => console.log('App listening at http://localhost:' + port));
+app.listen(port, '127.0.0.1', () => console.log('App listening at http://127.0.0.1:' + port));
 
 async function getPlants(after, records = []) {
     const { data } = await axios.get(objectUrl, { ...hubspotConfig(), params: { properties: properties.join(','), limit: 100, after } });
