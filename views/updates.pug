@@ -1,0 +1,19 @@
+doctype html
+html
+    head
+        title Update Custom Object Form | Integrating With HubSpot I Practicum
+        link(rel='stylesheet', href='/css/style.css')
+    body
+        h1 Update Custom Object Form
+        a(href='/') Return to the homepage
+        form(action='/update-cobj', method='post')
+            p
+                label(for='name') Name
+                input#name(type='text', name='name', required)
+            p
+                label(for='species') Species
+                input#species(type='text', name='species', required)
+            p
+                label(for='care_notes') Care notes
+                textarea#care_notes(name='care_notes', required)
+            button(type='submit') Submit

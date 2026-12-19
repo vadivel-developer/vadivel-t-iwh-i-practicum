@@ -1,0 +1,21 @@
+doctype html
+html
+    head
+        title Plant Table | Integrating With HubSpot I Practicum
+        link(rel='stylesheet', href='/css/style.css')
+    body
+        h1 Custom Object Table
+        a(href='/update-cobj') Add to this table
+        table
+            thead
+                tr
+                    th Name
+                    th Species
+                    th Care notes
+            tbody
+                each record in records
+                    tr
+                        td= record.properties.name
+                        td= record.properties.species
+                        td= record.properties.care_notes
+
